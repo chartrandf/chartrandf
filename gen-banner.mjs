@@ -178,4 +178,4 @@ function makeBanner(title, subtitle, outfile) {
   console.log(`${outfile} written (${(svg.length / 1024).toFixed(1)} KB)`);
 }
 
-makeBanner("Welcome To My Coding Space", 'francischartrand.com', 'banner.svg');
+makeBanner("Welcome To My Github", 'francischartrand.com', 'banner.svg');
